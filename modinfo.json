@@ -4,8 +4,8 @@
   "Anno": 8,
   "IncompatibleIds": null,
   "ModDependencies": null,
-  "LoadAfterIds": [  
-    "extended-specialists-pack-althandir-altdolphin"
+  "LoadAfterIds": [ 
+  
   ],
   "Difficulty": "easier",
   "Dependencies": {
