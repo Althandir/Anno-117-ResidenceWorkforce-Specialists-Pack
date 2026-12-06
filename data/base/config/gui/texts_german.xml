@@ -1,273 +1,210 @@
 <ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <!-- Specialist R02Resi-AddWF-R01-C -->
+    <!-- Title -->
+    <Text>
+      <Text>Vielversprechender Liberti</Text>
+      <LineId>1600000317</LineId> <!-- <GUID>1600000317</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Hat Hart für seinen Erfolg gearbeitet. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600000318</LineId>
+    </Text>
 
-  <!-- Specialist R02Resi-AddWF-R01-C -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Vielversprechender Liberti</Text>
-          <LineId>1600000317</LineId> <!-- <GUID>1600000317</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Hat Hart für seinen Erfolg gearbeitet. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-          <LineId>1600000318</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist R03Resi-AddWF-R01-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Domitia Regilla, Allzeit Begleitet</Text>
+      <LineId>1600000124</LineId> <!-- <GUID>1600000124</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Hat immer eine Gruppe von Liberti für ihre luxuriösen Bedürfnisse nötig. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600000125</LineId>
+    </Text>
 
-  <!-- Specialist R03Resi-AddWF-R01-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Domitia Regilla, Allzeit Begleitet</Text>
-          <LineId>1600000124</LineId> <!-- <GUID>1600000124</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Hat immer eine Gruppe von Liberti für ihre luxuriösen Bedürfnisse nötig. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-          <LineId>1600000125</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist R04Resi-AddWF-R02-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Cornelia Operosa, die Faszinierte</Text>
+      <LineId>1600000126</LineId> <!-- <GUID>1600000126</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Ist fasziniert von der harten Arbeit der einfachen Plebejer. Genießt das geschäftige Treiben und die handwerklichen Tätigkeiten. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600000127</LineId>
+    </Text>
 
-  <!-- Specialist R04Resi-AddWF-R02-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Cornelia Operosa, die Faszinierte</Text>
-          <LineId>1600000126</LineId> <!-- <GUID>1600000126</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Ist fasziniert von der harten Arbeit der einfachen Plebejer. Genießt das geschäftige Treiben und die handwerklichen Tätigkeiten. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-          <LineId>1600000127</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist R04Resi-AddWF-R01-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Marcus Pius, Fairer und Umsichtiger Patronus</Text>
+      <LineId>1600000156</LineId> <!-- <GUID>1600000156</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Ist sich bewusst, dass er ohne die Massen an Liberti ein Niemand wäre. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600000157</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>Benötigt nun eine große Anzahl weiterer Sponsoren. (200x Patrizier Wohnhäuser auf Insel)</Text>
+      <LineId>1600000294</LineId>
+    </Text>
 
-  <!-- Specialist R04Resi-AddWF-R01-L -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Marcus Pius, Fairer und Umsichtiger Patronus</Text>
-          <LineId>1600000156</LineId> <!-- <GUID>1600000156</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Ist sich bewusst, dass er ohne die Massen an Liberti ein Niemand wäre. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-          <LineId>1600000157</LineId> 
-      </Text>
-      <!-- Boosted Description -->
-      <Text>
-          <Text>Benötigt nun eine große Anzahl weiterer Sponsoren. (200x Patrizier Wohnhäuser auf Insel)</Text>
-          <LineId>1600000294</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist C03Resi-AddWF-C02-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Schmied im Ruhestand</Text>
+      <LineId>1600000190</LineId> <!-- <GUID>1600000190</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Die Jugend kann immer von den Älteren lernen. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600000191</LineId>
+    </Text>
 
-  <!-- Specialist C03Resi-AddWF-C02-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Schmied im Ruhestand</Text>
-          <LineId>1600000190</LineId> <!-- <GUID>1600000190</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Die Jugend kann immer von den Älteren lernen. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-          <LineId>1600000191</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist R03Resi-AddWF-R02-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Aufstrebende Plebejerin</Text>
+      <LineId>1600000206</LineId> <!-- <GUID>1600000206</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Dank ihrer harten Arbeit ist sie bereit, in die nächste römische Gesellschaftsschicht aufzusteigen. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600000207</LineId>
+    </Text>
 
-  <!-- Specialist R03Resi-AddWF-R02-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Aufstrebende Plebejerin</Text>
-          <LineId>1600000206</LineId> <!-- <GUID>1600000206</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Dank ihrer harten Arbeit ist sie bereit, in die nächste römische Gesellschaftsschicht aufzusteigen. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-          <LineId>1600000207</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist R04Resi-AddWF-R03-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Aufstrebender Equites</Text>
+      <LineId>1600000208</LineId> <!-- <GUID>1600000208</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Reich, aber nicht reich genug, um als relevant zu gelten. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600000209</LineId>
+    </Text>
 
-  <!-- Specialist R04Resi-AddWF-R03-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Aufstrebender Equites</Text>
-          <LineId>1600000208</LineId> <!-- <GUID>1600000208</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Reich, aber nicht reich genug, um als relevant zu gelten. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-          <LineId>1600000209</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist RC03Resi-AddWF-RC02-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Bodenständiger Edelmann</Text>
+      <LineId>1600000210</LineId> <!-- <GUID>1600000210</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Nicht so abgehoben wie andere Edelmänner. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600000211</LineId>
+    </Text>
 
-  <!-- Specialist RC03Resi-AddWF-RC02-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Bodenständiger Edelmann</Text>
-          <LineId>1600000210</LineId> <!-- <GUID>1600000210</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Nicht so abgehoben wie andere Edelmänner. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-          <LineId>1600000211</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist RC03C03Resi-AddWF-C01-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Lucia Domitius Catavignus, Römisch-Keltische Botschafterin</Text>
+      <LineId>1600000238</LineId> <!-- <GUID>1600000238</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Schließt die kulturelle Kluft zwischen Römern und Kelten. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600000239</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>"Ich genieße die Schlichtheit der Ältestenhalle." (1x Ältestenrat auf Insel)</Text>
+      <LineId>1600000295</LineId>
+    </Text>
 
-  <!-- Specialist RC03C03Resi-AddWF-C01-L -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Lucia Domitius Catavignus, Römisch-Keltische Botschafterin</Text>
-          <LineId>1600000238</LineId> <!-- <GUID>1600000238</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Schließt die kulturelle Kluft zwischen Römern und Kelten. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-          <LineId>1600000239</LineId> 
-      </Text>
-      <!-- Boosted Description -->
-      <Text>
-          <Text>"Ich genieße die Schlichtheit der Ältestenhalle." (1x Ältestenrat auf Insel)</Text>
-          <LineId>1600000295</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
-  
-  <!-- Specialist RC02Resi-AddWF-C01-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Händlerin mit Gefolgschaft</Text>
-          <LineId>1600000240</LineId> <!-- <GUID>1600000240</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Hat so viel zu handeln, dass sie immer die Gesellschaft von starken Männern braucht. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-          <LineId>1600000241</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
-  
-  <!-- Specialist C02Resi-AddWF-C01-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Verliebter Wanderer</Text>
-          <LineId>1600000242</LineId> <!-- <GUID>1600000242</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Er möchte seiner Liebsten Blumen bringen, findet aber nur Kräuter. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-          <LineId>1600000243</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist RC02Resi-AddWF-C01-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Händlerin mit Gefolgschaft</Text>
+      <LineId>1600000240</LineId> <!-- <GUID>1600000240</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Hat so viel zu handeln, dass sie immer die Gesellschaft von starken Männern braucht. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600000241</LineId>
+    </Text>
 
-  <!-- Specialist RE03E03HostE01-L -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-        <Text>Thermuthis Synallaxis, Sternengeleitete Brückenbauerin</Text>
-        <LineId>1600001225</LineId> <!-- <GUID>1600001225</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Die Sterne motivieren sie dazu, die kulturelle Kluft zwischen Römern und Ägyptern zu überbrücken.. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-        <LineId>1600001226</LineId>
-      </Text>
-      <!-- Boosted Description -->
-      <Text>
-        <Text>"Lasst mich die Sterne beobachten." &#xD;(1x Observatorium auf Insel)</Text>
-        <LineId>1600001227</LineId>
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist C02Resi-AddWF-C01-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Verliebter Wanderer</Text>
+      <LineId>1600000242</LineId> <!-- <GUID>1600000242</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Er möchte seiner Liebsten Blumen bringen, findet aber nur Kräuter. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600000243</LineId>
+    </Text>
 
-  <!-- Specialist E02HostE01-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-        <Text>Fleißiger Drescher</Text>
-        <LineId>1600001228</LineId> <!-- <GUID>1600001228</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Träumt davon, endlich Töpfer zu werden. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-        <LineId>1600001229</LineId>
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist RE03E03HostE01-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Thermuthis Synallaxis, Sternengeleitete Brückenbauerin</Text>
+      <LineId>1600001225</LineId> <!-- <GUID>1600001225</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Die Sterne motivieren sie dazu, die kulturelle Kluft zwischen Römern und Ägyptern zu überbrücken.. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600001226</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>"Lasst mich die Sterne beobachten." &#xD;(1x Observatorium auf Insel)</Text>
+      <LineId>1600001227</LineId>
+    </Text>
 
-  <!-- Specialist E03HostE02-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-        <Text>Gütige Priesterin</Text>
-        <LineId>1600001232</LineId> <!-- <GUID>1600001232</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>"Du darfst bleiben... vorerst." &#xD;(Altdolphin-ResiWF-Pack)</Text>
-        <LineId>1600001233</LineId>
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist E02HostE01-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Fleißiger Drescher</Text>
+      <LineId>1600001228</LineId> <!-- <GUID>1600001228</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Träumt davon, endlich Töpfer zu werden. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600001229</LineId>
+    </Text>
 
-  <!-- Specialist RE02HostE01-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-        <Text>Überarbeiteter Schreiber</Text>
-        <LineId>1600001230</LineId> <!-- <GUID>1600001230</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Etwas zusätzliche Unterstützung wäre hilfreich, damit er sich stärker auf das Schreiben konzentrieren kann. &#xD;(Altdolphin-ResiWF-Pack)</Text>
-        <LineId>1600001231</LineId>
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist E03HostE02-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Gütige Priesterin</Text>
+      <LineId>1600001232</LineId> <!-- <GUID>1600001232</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Du darfst bleiben... vorerst." &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600001233</LineId>
+    </Text>
 
-  <!-- Specialist RE03HostRE02-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-        <Text>Persönlicher Schreiber</Text>
-        <LineId>1600001234</LineId> <!-- <GUID>1600001234</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>"Ich bin hier, um die Geschichte von ... äh ... wer war das noch gleich? ..." &#xD;(Altdolphin-ResiWF-Pack)</Text>
-        <LineId>1600001235</LineId>
-      </Text>
-    </ModOp>
-  </Group>  
+    <!-- Specialist RE02HostE01-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Überarbeiteter Schreiber</Text>
+      <LineId>1600001230</LineId> <!-- <GUID>1600001230</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Etwas zusätzliche Unterstützung wäre hilfreich, damit er sich stärker auf das Schreiben konzentrieren kann. &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600001231</LineId>
+    </Text>
+
+    <!-- Specialist RE03HostRE02-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Persönlicher Schreiber</Text>
+      <LineId>1600001234</LineId> <!-- <GUID>1600001234</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Ich bin hier, um die Geschichte von ... äh ... wer war das noch gleich? ..." &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600001235</LineId>
+    </Text>
+  </ModOp>
 </ModOps>
