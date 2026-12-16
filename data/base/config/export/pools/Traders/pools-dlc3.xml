@@ -28,7 +28,12 @@
 
   <!-- RewardPool Epic -->
   <ModOp Type="add" GUID="174423,174400,174408" Path="/Values/RewardPool/ItemsPool">
-
+    <Item>
+      <ItemLink>1600001397</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001399</ItemLink>
+    </Item>
   </ModOp>
 
   <!-- RewardPool Legendary -->

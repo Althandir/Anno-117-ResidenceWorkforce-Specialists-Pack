@@ -4,7 +4,7 @@
     <!-- Title -->
     <Text>
       <Text>Promising Liberti</Text>
-      <LineId>1600000317</LineId> <!-- <GUID>1600000317</GUID> -->
+      <LineId>1600000317</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -16,7 +16,7 @@
     <!-- Title -->
     <Text>
       <Text>Domitia Regilla, Always Accompanied</Text>
-      <LineId>1600000124</LineId> <!-- <GUID>1600000124</GUID> -->
+      <LineId>1600000124</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -28,7 +28,7 @@
     <!-- Title -->
     <Text>
       <Text>Cornelia Operosa, the Fascinated One</Text>
-      <LineId>1600000126</LineId> <!-- <GUID>1600000126</GUID> -->
+      <LineId>1600000126</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -40,7 +40,7 @@
     <!-- Title -->
     <Text>
       <Text>Marcus Pius, Fair and Thoughtful Patronus</Text>
-      <LineId>1600000156</LineId> <!-- <GUID>1600000156</GUID> -->
+      <LineId>1600000156</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -57,7 +57,7 @@
     <!-- Title -->
     <Text>
       <Text>Retired Smith</Text>
-      <LineId>1600000190</LineId> <!-- <GUID>1600000190</GUID> -->
+      <LineId>1600000190</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -69,7 +69,7 @@
     <!-- Title -->
     <Text>
       <Text>Aspiring Plebeian</Text>
-      <LineId>1600000206</LineId> <!-- <GUID>1600000206</GUID> -->
+      <LineId>1600000206</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -81,7 +81,7 @@
     <!-- Title -->
     <Text>
       <Text>Aspiring Equites</Text>
-      <LineId>1600000208</LineId> <!-- <GUID>1600000208</GUID> -->
+      <LineId>1600000208</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -93,7 +93,7 @@
     <!-- Title -->
     <Text>
       <Text>Grounded Nobleman</Text>
-      <LineId>1600000210</LineId> <!-- <GUID>1600000210</GUID> -->
+      <LineId>1600000210</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -105,7 +105,7 @@
     <!-- Title -->
     <Text>
       <Text>Lucia Domitius Catavignus, Romano-Celtic Envoy</Text>
-      <LineId>1600000238</LineId> <!-- <GUID>1600000238</GUID> -->
+      <LineId>1600000238</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -122,7 +122,7 @@
     <!-- Title -->
     <Text>
       <Text>Merchant with Entourage</Text>
-      <LineId>1600000240</LineId> <!-- <GUID>1600000240</GUID> -->
+      <LineId>1600000240</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -134,7 +134,7 @@
     <!-- Title -->
     <Text>
       <Text>Lovestruck Wader</Text>
-      <LineId>1600000242</LineId> <!-- <GUID>1600000242</GUID> -->
+      <LineId>1600000242</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -146,7 +146,7 @@
     <!-- Title -->
     <Text>
       <Text>Thermuthis Synallaxis, Star-guided Connector</Text>
-      <LineId>1600001225</LineId> <!-- <GUID>1600001225</GUID> -->
+      <LineId>1600001225</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -163,7 +163,7 @@
     <!-- Title -->
     <Text>
       <Text>Hardworking Thresher</Text>
-      <LineId>1600001228</LineId> <!-- <GUID>1600001228</GUID> -->
+      <LineId>1600001228</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -175,7 +175,7 @@
     <!-- Title -->
     <Text>
       <Text>Gracious Priestess</Text>
-      <LineId>1600001232</LineId> <!-- <GUID>1600001232</GUID> -->
+      <LineId>1600001232</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -187,7 +187,7 @@
     <!-- Title -->
     <Text>
       <Text>Overworked Scribe</Text>
-      <LineId>1600001230</LineId> <!-- <GUID>1600001230</GUID> -->
+      <LineId>1600001230</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -199,14 +199,37 @@
     <!-- Title -->
     <Text>
       <Text>Personal Scribe</Text>
-      <LineId>1600001234</LineId> <!-- <GUID>1600001234</GUID> -->
+      <LineId>1600001234</LineId>
     </Text>
     <!-- Description -->
     <Text>
       <Text>"I am here to write the story of... uhm... who was it again?" &#xD;(Altdolphin-ResiWF-Pack)</Text>
       <LineId>1600001235</LineId>
     </Text>
+
+    <!-- Specialist E03HostRE02-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Forgetful Chanter</Text>
+      <LineId>1600001397</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"I need my personal Notetaker! Where is he again?" &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600001398</LineId>
+    </Text>
+
+    <!-- Specialist RE03HostE02-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Lazy Gymnarch</Text>
+      <LineId>1600001399</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Hmm... I am not in mood for this. Let the minions do the work." &#xD;(Altdolphin-ResiWF-Pack)</Text>
+      <LineId>1600001400</LineId>
+    </Text>
+
   </ModOp>
 </ModOps>
-
-

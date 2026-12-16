@@ -1,60 +1,66 @@
 <ModOps>
-<!-- Add to RewardPools -->
-<!-- RewardList All Items & Specialists Items-->
-<Group>
+  <!-- Add to RewardPools -->
+  <!-- RewardList All Items & Specialists Items-->
+  <Group>
     <ModOp Type="add" GUID="43037,82598" Path="/Values/RewardPool/ItemsPool">
-    <!-- Common -->
-    <Item>
+      <!-- Common -->
+      <Item>
         <ItemLink>1600000317</ItemLink>
-    </Item>
+      </Item>
 
-    <!-- Rare -->
-    <Item>
+      <!-- Rare -->
+      <Item>
         <ItemLink>1600000190</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000206</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000208</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000210</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000240</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000242</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600001228</ItemLink>
-    </Item>  
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600001232</ItemLink>
-    </Item>  
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600001230</ItemLink>
-    </Item>  
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600001234</ItemLink>
-    </Item>
-    <!-- Epic -->
-    <Item>
+      </Item>
+      <!-- Epic -->
+      <Item>
         <ItemLink>1600000124</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000126</ItemLink>
-    </Item>
+      </Item>
+      <Item>
+        <ItemLink>1600001397</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001399</ItemLink>
+      </Item>
 
-    <!-- Legendary -->
-    <Item>
+      <!-- Legendary -->
+      <Item>
         <ItemLink>1600000156</ItemLink>
-    </Item>  
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000238</ItemLink>
-    </Item>  
+      </Item>
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>
