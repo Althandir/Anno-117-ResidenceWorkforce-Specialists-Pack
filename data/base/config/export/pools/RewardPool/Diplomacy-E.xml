@@ -1,15 +1,22 @@
 <ModOps>
-<!-- Add to RewardPools -->
-<!-- RewardList Diplomacy Epic -->
-<Group>
+  <!-- Add to RewardPools -->
+  <!-- RewardList Diplomacy Epic -->
+  <Group>
     <ModOp Type="add" GUID="121877" Path="/Values/RewardPool/ItemsPool">
-    <Item>
+      <Item>
         <ItemLink>1600000124</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000126</ItemLink>
-    </Item>
+      </Item>
+      <Item>
+        <ItemLink>1600001397</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001399</ItemLink>
+      </Item>
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>
+

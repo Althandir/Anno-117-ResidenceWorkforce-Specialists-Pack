@@ -27,6 +27,8 @@
 <!-- Epic Specialists -->
 <Include File="items-epic/R03HostR01-E.xml" />
 <Include File="items-epic/R04HostR02-E.xml" />
+<Include File="items-epic/E03HostRE02-E.xml" />
+<Include File="items-epic/RE03HostE02-E.xml" />
 
 <!-- Legendary Specialists -->
 <Include File="items-legendary/R04HostR01-L.xml" />
