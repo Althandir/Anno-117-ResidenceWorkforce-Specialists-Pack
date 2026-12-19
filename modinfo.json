@@ -68,38 +68,47 @@
   {
     "TradePrice_Common":
     {
+      "label": "Tradeprice Common Specialists",
       "default": "10000"
     },
     "TradePrice_Rare":
     {
+      "label": "Tradeprice Rare Specialists",
       "default": "25000"
     },
     "TradePrice_Epic":
     {
+      "label": "Tradeprice Epic Specialists",
       "default": "200000"
     },
     "TradePrice_Legendary":
     {
+      "label": "Tradeprice Legendary Specialists",
       "default": "750000"
     },
     "Attributes_Common":
     {
+      "label": "Attribute Value - Common Specialists",
       "default": "-3"
     },
     "Attributes_Rare":
     {
+      "label": "Attribute Value - Rare Specialists",
       "default": "-3"
     },
     "Attributes_Epic":
     {
+      "label": "Attribute Value - Epic Specialists",
       "default": "-3"
     },
     "Attributes_Legendary":
     {
+      "label": "(Non-Boosted) Attribute Value - Legendary Specialists",
       "default": "-3"
     },
     "Attributes_Legendary_Boosted":
     {
+      "label": "(Boosted) Attribute Value - Legendary Specialists",
       "default": "-4"
     }
 
