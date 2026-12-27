@@ -79,12 +79,12 @@
                 </AmountOrPercent>
               </FireSafety>
             </AdditionalAttributes>
-            <WorkforceModifierInPercent>0</WorkforceModifierInPercent>
             <AdditionalWorkforces>
               <Item>
                 <WorkforceGUID>2196</WorkforceGUID>
               </Item>
             </AdditionalWorkforces>
+            <WorkforceModifierInPercent><ModValue Insert="$Attributes_Workforce_Modifier" /></WorkforceModifierInPercent>
           </BuildingUpgrade>
           <Buff>
             <SourceCategory>Item</SourceCategory>

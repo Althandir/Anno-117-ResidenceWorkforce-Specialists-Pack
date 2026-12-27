@@ -85,6 +85,7 @@
                 <WorkforceGUID>149685</WorkforceGUID>
               </Item>
             </AdditionalWorkforces>
+            <WorkforceModifierInPercent><ModValue Insert="$Attributes_Workforce_Modifier" /></WorkforceModifierInPercent>
           </BuildingUpgrade>
           <Buff>
             <SourceCategory>Item</SourceCategory>
