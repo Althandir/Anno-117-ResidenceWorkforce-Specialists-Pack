@@ -110,6 +110,11 @@
     {
       "label": "(Boosted) Attribute Value - Legendary Specialists",
       "default": "-4"
+    },
+    "Attributes_Workforce_Modifier":
+    {
+      "label":"Workforce Reduction Value - All Specialists",
+      "default":"-10"
     }
 
 

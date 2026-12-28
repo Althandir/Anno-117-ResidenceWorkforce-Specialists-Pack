@@ -30,7 +30,7 @@
             <Niche>Diplomacy</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
             <Origin>DLC03</Origin>
-            <BarkPool>0</BarkPool> 
+            <BarkPool>0</BarkPool>
             <Rarity>Epic</Rarity>
           </Item>
           <Locked>
@@ -85,6 +85,7 @@
                 <WorkforceGUID>150545</WorkforceGUID>
               </Item>
             </AdditionalWorkforces>
+            <WorkforceModifierInPercent><ModValue Insert="$Attributes_Workforce_Modifier" /></WorkforceModifierInPercent>
           </BuildingUpgrade>
           <Buff>
             <SourceCategory>Item</SourceCategory>
@@ -96,5 +97,6 @@
   </Group>
 
 </ModOps>
+
 
 
