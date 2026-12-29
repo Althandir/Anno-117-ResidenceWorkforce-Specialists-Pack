@@ -114,7 +114,7 @@
     "Attributes_Workforce_Modifier":
     {
       "label":"Workforce Reduction Value - All Specialists",
-      "default":"-10"
+      "default":"-15"
     }
 
 
